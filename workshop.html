@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Храмовник · Мастерская Веспера</title>
+  <link rel="stylesheet" href="workshop.css">
+</head>
+<body>
+  <img id="sky" alt="" src="assets/vesper.png">
+  <img hidden id="stone" alt="" src="assets/floor.png">
+  <div class="mist"></div>
+  <canvas id="stage" aria-label="Трёхмерная модель храмовника. Потяните мышью для поворота."></canvas>
+  <div id="load">Открываем мастерскую…</div>
+  <header>
+    <div id="sigil"></div><div class="logo"><strong>Пепельный хор</strong><small>Мастерская Веспера</small></div>
+    <div class="rule"></div>
+    <select id="role" aria-label="Выбор персонажа"><option value="0">Храмовник</option><option value="1">Следопытка</option><option value="2">Чернокнижник</option><option value="3">Сестра Лира</option></select>
+    <button id="pack" aria-label="Гончие"></button>
+    <button id="audio" aria-label="Звук" aria-pressed="false"></button>
+    <button id="spin" aria-label="Автоповорот" aria-pressed="false"></button>
+    <button id="reset" aria-label="Сбросить камеру"></button>
+  </header>
+  <aside class="left">
+    <small>Орден чёрного солнца</small>
+    <h1>Храмовник</h1>
+    <h2 id="lookLabel">Облик</h2>
+    <div class="looks">
+      <button data-look="0"><span></span>Изгнанник</button>
+      <button data-look="1"><span></span>Дозорный</button>
+      <button data-look="2"><span></span>Регент</button>
+    </div>
+    <h2 id="infoLabel">Снаряжение</h2>
+    <div id="items"></div>
+    <div id="description" aria-live="polite"></div>
+  </aside>
+  <aside class="right">
+    <h2>Анимации</h2>
+    <div id="takes"></div>
+  </aside>
+  <footer>
+    <div class="playback">
+      <button id="play" aria-label="Пауза"></button>
+      <input type="range" id="time" aria-label="Кадр" min="0" max="1000" value="0">
+      <output id="counter"></output>
+      <button id="speed" title="Скорость анимации">1×</button>
+    </div>
+    <div id="tips">Потяни для поворота <i></i> Колесо для масштаба <i></i> Пробел для паузы</div>
+  </footer>
+  <script type="application/octet-stream" id="knightData"></script>
+  <script type="application/octet-stream" id="AshData"></script>
+  <script type="application/octet-stream" id="BriarData"></script>
+  <script type="application/octet-stream" id="MoonData"></script>
+  <script src="vendor/three.min.js"></script><script src="vendor/gltf.js"></script>
+  <script src="js/icons.js"></script><script src="js/foley.js"></script>
+  <script src="js/keeper.js"></script><script src="js/hounds.js"></script><script src="js/workshop.js"></script>
+</body>
+</html>

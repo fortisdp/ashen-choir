@@ -1,0 +1,16 @@
+# Local copies, other projects, and old builds
+/Ashen-Choir-source/
+/legacy/
+/output/
+*.zip
+
+# Local tools and caches
+.DS_Store
+.env
+.env.*
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.log
